@@ -52,5 +52,16 @@ h1, h2, h3, h4, h5, h6 {
 
 body {
     display: flex;
-    
+    height: 100vh;
+    width: auto;
+}
+
+.img-container {
+    background-image: url('./assets/europeana-5TK1F5VfdIk-unsplash.jpg');
+    background-size: cover;
+    flex: 1;
+}
+
+.form-container {
+    flex: 2;
 }
