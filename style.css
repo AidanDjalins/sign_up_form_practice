@@ -48,8 +48,6 @@ h1, h2, h3, h4, h5, h6 {
   isolation: isolate;
 }
 
-/* DESIGN STYLES */
-
 body {
     display: flex;
     min-height: 100vh;
@@ -63,23 +61,32 @@ body {
     display: flex;
     flex: 1;
     flex-direction: column;
-    justify-content: center;
+    justify-content: space-around;
     align-items: center;
     color: #fff;
 }
 
 .img-container p {
-  flex-direction: column;
-  justify-self: end;
+  position: relative;
+  top: 22%;
 }
 
 .img-sidebar {
+  width: 100%;
   display: flex;
+  justify-content: center;
+  background-color: rgba(0, 0, 0, 0.5);
   gap: 16px;
+  padding: 10px 0;
+}
+
+.img-sidebar h1 {
+  font-family: "Marck Script", cursive;
+  font-size: 3rem;
 }
 
 .img-sidebar img {
-    width: 48px;
+    width: 72px;
     height: auto;
     fill: #fff;
 }
