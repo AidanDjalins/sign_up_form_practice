@@ -52,14 +52,36 @@ h1, h2, h3, h4, h5, h6 {
 
 body {
     display: flex;
-    height: 100vh;
+    min-height: 100vh;
     width: auto;
 }
 
 .img-container {
     background-image: url('./assets/europeana-5TK1F5VfdIk-unsplash.jpg');
     background-size: cover;
+    color: black;
+    display: flex;
     flex: 1;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+}
+
+.img-container p {
+  flex-direction: column;
+  justify-self: end;
+}
+
+.img-sidebar {
+  display: flex;
+  gap: 16px;
+}
+
+.img-sidebar img {
+    width: 48px;
+    height: auto;
+    fill: #fff;
 }
 
 .form-container {
