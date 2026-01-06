@@ -71,7 +71,7 @@ body {
 
 .img-container p {
   position: relative;
-  top: 22%;
+  top: 21%;
 }
 
 .img-sidebar {
@@ -116,6 +116,7 @@ body {
 }
 
 .form-container p, .form-container span {
+  width: 70%;
   padding: 0px 32px;
 }
 
@@ -129,16 +130,37 @@ body {
   box-shadow: 0 4px 2px -1px rgb(204, 204, 204);
 }
 
+.form-container a {
+  text-decoration: none;
+  font-weight: 600;
+  color: #55502d;
+}
+
+.form-container button {
+  border: none;
+  background-color: #55502d;
+  box-shadow: 3px 3px 5px rgb(204, 204, 204);
+  color: #fff;
+  border-radius: 5px;
+  padding: 0.8rem 3rem;
+  font-weight: 600;
+}
+
+.form-container button:hover {
+  cursor: pointer;
+  background-color: #423f23;
+}
+
 /* FORM STYLING */
 
 form {
   padding: 0 2rem;
-  width: 80%;
+  width: 60%;
 }
 
 .form-row {
-  margin: 0 1rem 1rem 0;
-  gap: 1rem;
+  padding-bottom: 1rem;
+  gap: 4rem;
   display: flex;
   flex-wrap: nowrap;
   justify-content: space-between;
@@ -146,4 +168,15 @@ form {
 
 label, input {
   width: 100%;
+}
+
+label {
+  font-size: 0.8rem;
+}
+
+.form-row > div {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: column;
 }
