@@ -110,15 +110,9 @@ body {
   align-self: flex-start;
 }
 
-form {
-  background-color: #fff;
-  display: flex;
-  flex-wrap: wrap;
-}
-
-.form-container p, .form-container span {
+.form-container p {
   font-size: 1.5rem;
-  font-weight: bolder;
+  font-weight: 600;
 }
 
 .form-container p, .form-container span {
@@ -127,4 +121,29 @@ form {
 
 .form-container button {
   margin-left: 32px;
+}
+
+.form-wrapper {
+  background-color: #fff;
+  padding: 1rem 0;
+  box-shadow: 0 4px 2px -1px rgb(204, 204, 204);
+}
+
+/* FORM STYLING */
+
+form {
+  padding: 0 2rem;
+  width: 80%;
+}
+
+.form-row {
+  margin: 0 1rem 1rem 0;
+  gap: 1rem;
+  display: flex;
+  flex-wrap: nowrap;
+  justify-content: space-between;
+}
+
+label, input {
+  width: 100%;
 }
