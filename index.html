@@ -30,41 +30,41 @@
         <div class="form-wrapper">
             <p>Let's do this!</p>
             <br>
-            <form action="" method="post">
+            <form action="" method="post" id="signup_form">
                 <div class='form-row'>
                     <div>
                         <label for='firstName'>FIRST NAME</label>
-                        <input id='firstName' name='firstName' type='text' />
+                        <input id='firstName' name='firstName' type='text' required/>
                     </div>
                     <div>
                         <label for='lastName'>LAST NAME</label>
-                        <input id='lastName' name='lastName' type='text' />
+                        <input id='lastName' name='lastName' type='text' required/>
                     </div>
                 </div>
                 <div class='form-row'>
                     <div>
                         <label for='email'>EMAIL</label>
-                        <input id='email' name='email' type='email' />
+                        <input id='email' name='email' type='email' required/>
                     </div>
             
                     <div>
                         <label for='phoneNumber'>PHONE NUMBER</label>
-                        <input id='phoneNumber' name='phoneNumber' type='tel' />
+                        <input id='phoneNumber' name='phoneNumber' type='tel' required/>
                     </div>
                 </div>
                 <div class='form-row'>
                     <div>
                         <label for='password'>PASSWORD</label>
-                        <input id='password' name='password' type='password' />
+                        <input id='password' name='password' type='password' required/>
                     </div>
                     <div>
                         <label for='confirmPassword'>CONFIRM PASSWORD</label>
-                        <input id='confirmPassword' name='confirmPassword' type='password' />
+                        <input id='confirmPassword' name='confirmPassword' type='password' required/>
                     </div>
                 </div>
             </form>
         </div>
-        <button>Create Account</button>
+        <button type="submit" name="signup" form="signup_form">Create Account</button>
         <span>Already have an account? <a href="#">Log in</a></span>
     </div>
 </body>
